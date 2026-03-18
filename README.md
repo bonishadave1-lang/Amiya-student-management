@@ -2,7 +2,7 @@
 A modern, responsive Student Management System developed for academic record tracking. This portal demonstrates a Single Page Application (SPA) architecture with advanced features like dynamic data simulation and automated report generation.
 
 🚀 Live Demo
-(Click here to view the Portal)
+(Click here to view the Portal)https://github.com/bonishadave1-lang/Amiya-student-management.git
 
 ✨ Key Features
 Dynamic Data Generation: Automatically simulates 400+ student records with randomized academic scores and attendance.
